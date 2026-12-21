@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../blob/output/snake-dark.svg?raw=true" alt="Contribution Snake" />
+  <img src="../raw/output/snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 
