@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="../raw/output/snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://githubusercontent.com" alt="Contribution Snake" />
 </p>
+
 
 
 
