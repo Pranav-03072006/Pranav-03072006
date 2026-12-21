@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Contribution Snake" />
+  <img src="../blob/output/snake-dark.svg?raw=true" alt="Contribution Snake" />
 </p>
 
 
